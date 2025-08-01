@@ -1,0 +1,136 @@
+/*
+ * การตั้งค่าพื้นฐานของหน้าเว็บ
+ * ใช้ FONT ที่สวยงาม และตั้งค่าขนาดพื้นฐาน
+ */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #a4e5c8 0%, #7ec2b0 100%); /* เปลี่ยนพื้นหลังเป็น Gradient สีเขียวอ่อน */
+    color: #333;
+    animation: fadeIn 1s ease-in-out; /* เพิ่ม Animation ตอนโหลดหน้าเว็บ */
+}
+
+/* Animation สำหรับการโหลดหน้าเว็บ */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/*
+ * การตกแต่ง Container ของ Login Form
+ * เพิ่มเงาที่ดูมีมิติ และปรับมุมให้โค้งมน
+ */
+.login-container {
+    background-color: #ffffff;
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* ปรับความเข้มของเงาให้ดูอ่อนลง */
+    width: 380px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.login-container:hover {
+    transform: translateY(-5px); /* เพิ่มลูกเล่นเมื่อเอาเมาส์ไปชี้ */
+}
+
+/*
+ * การตกแต่งส่วนหัว
+ */
+.login-form h2 {
+    font-size: 2.2rem;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+/*
+ * การตกแต่งช่องกรอกข้อมูล (Input)
+ * ปรับลดระยะห่างเพื่อให้ UI ชิดกันมากขึ้นอีก
+ */
+.input-group {
+    margin-bottom: 5px; /* ลดระยะห่างด้านล่างของแต่ละกลุ่ม input ให้ชิดยิ่งขึ้น */
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 0px; /* ลดระยะห่างด้านล่างของ label ให้ใกล้กับ input มากขึ้นอีก */
+    font-weight: 600;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Effect เมื่อผู้ใช้คลิกที่ช่องกรอกข้อมูล */
+.input-group input:focus {
+    border-color: #7ec2b0;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(126, 194, 176, 0.3); /* ปรับเงาตอน Focus เป็นสีเขียวอ่อน */
+}
+
+/* ปรับระยะห่างของ input group สุดท้ายก่อนปุ่ม */
+.login-form .input-group:last-of-type {
+    margin-bottom: 10px; /* ลดระยะห่างก่อนถึงปุ่มอีกเล็กน้อย */
+}
+
+/*
+ * การตกแต่งปุ่ม Login
+ */
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(to right, #7ec2b0, #40a08e); /* Gradient สำหรับปุ่มเป็นสีเขียว */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(64, 160, 142, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-btn:hover {
+    transform: translateY(-3px); /* เพิ่มลูกเล่นเมื่อเอาเมาส์ไปชี้ */
+    box-shadow: 0 6px 20px rgba(64, 160, 142, 0.5);
+}
+
+/*
+ * การตกแต่ง Links
+ */
+.links-group {
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+.links-group a {
+    color: #40a08e; /* เปลี่ยนสีลิงก์เป็นสีเขียว */
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+.links-group a:hover {
+    color: #7ec2b0;
+    text-decoration: underline;
+}
+
+.links-group span {
+    color: #ccc;
+    margin: 0 8px;
+}

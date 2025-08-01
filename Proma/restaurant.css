@@ -1,0 +1,269 @@
+/*
+ * การตั้งค่าพื้นฐาน
+ */
+body {
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f7f6; /* สีพื้นหลังอ่อนๆ */
+}
+
+/* Main Wrapper for Flexbox Layout */
+.main-wrapper {
+    display: flex;
+    min-height: 100vh; /* ทำให้เต็มความสูงจอ */
+}
+
+/*
+ * Sidebar (แถบเมนูด้านซ้าย)
+ */
+.sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, #a4e5c8 0%, #7ec2b0 100%); /* Gradient สีเขียวอ่อน */
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sidebar-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.sidebar-header h3 {
+    font-size: 1.8rem;
+    color: #333; /* สีเข้มขึ้นเพื่อให้อ่านง่ายบนพื้นหลังอ่อน */
+    font-weight: 700;
+    margin: 0;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-nav li {
+    margin-bottom: 10px;
+}
+
+.sidebar-nav a {
+    display: flex; /* ใช้ flex เพื่อจัดไอคอนและข้อความ */
+    align-items: center;
+    padding: 12px 15px;
+    text-decoration: none;
+    color: #333; /* สีข้อความปกติ */
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav a.active {
+    background-color: rgba(255, 255, 255, 0.3); /* พื้นหลังโปร่งแสงเมื่อ hover/active */
+    color: #333;
+    font-weight: 600;
+}
+
+.sidebar-nav a i {
+    margin-right: 12px;
+    font-size: 1.2rem;
+    color: #40a08e; /* สีไอคอน */
+}
+
+/*
+ * Main Content Area
+ */
+.main-content {
+    flex-grow: 1; /* ให้ขยายเต็มพื้นที่ที่เหลือ */
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top Bar within Main Content (User Info + Logout) */
+.top-bar {
+    display: flex;
+    justify-content: flex-end; /* จัดให้เนื้อหาไปอยู่ทางขวา */
+    align-items: center;
+    padding: 10px 0; /* ลด padding เพื่อให้ชิดขอบบน */
+    margin-bottom: 30px; /* ระยะห่างจาก Header ด้านล่าง */
+    border-bottom: 1px solid #e0e0e0; /* เส้นแบ่ง */
+    padding-bottom: 20px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #40a08e;
+}
+
+.user-info .fas {
+    font-size: 1.5rem;
+}
+
+.logout-btn {
+    text-decoration: none;
+    color: #888;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    margin-left: 20px; /* ระยะห่างจาก user info */
+}
+
+.logout-btn:hover {
+    color: #e74c3c;
+}
+
+.logout-btn .fas {
+    margin-right: 5px;
+}
+
+
+/* Main Content Header */
+.main-content-header {
+    text-align: center;
+    margin-bottom: 40px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.main-content-header h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+}
+
+.main-content-header p {
+    color: #666;
+    margin-top: 10px;
+}
+
+/*
+ * Image Carousel Styles
+ * ปรับขนาดและจัดตำแหน่งให้ใหญ่ขึ้นและอยู่ตรงกลาง
+ */
+.image-carousel-section {
+    margin-bottom: 40px; /* ระยะห่างด้านล่างของ carousel */
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    position: relative;
+    /* เพิ่มการจัดกึ่งกลาง */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-container {
+    position: relative;
+    max-width: 900px; /* เพิ่มความกว้างสูงสุดของ carousel ให้ใหญ่ขึ้น */
+    width: 100%; /* ให้ใช้ความกว้างเต็มพื้นที่ที่กำหนด */
+    margin: 0 auto; /* จัดให้อยู่กึ่งกลาง */
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.carousel-slide {
+    display: none;
+    width: 100%;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 500px; /* เพิ่มความสูงของรูปภาพให้ใหญ่ขึ้น */
+    object-fit: cover; /* ครอบคลุมพื้นที่โดยไม่บิดเบี้ยว */
+    display: block;
+    border-radius: 8px;
+}
+
+/* Removed prev-btn and next-btn styles as they are no longer in HTML */
+
+
+/* Info Section (Placeholder) */
+.info-section {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.info-section h3 {
+    font-size: 1.8rem;
+    color: #40a08e;
+    margin-bottom: 15px;
+}
+
+.info-section p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .main-wrapper {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+        padding: 15px;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    }
+    .sidebar-header {
+        display: none;
+    }
+    .sidebar-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    .sidebar-nav li {
+        margin-bottom: 0;
+    }
+    .sidebar-nav a {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+    .sidebar-nav a i {
+        margin-right: 5px;
+    }
+    .main-content {
+        padding: 20px;
+    }
+    .top-bar {
+        justify-content: space-between;
+        margin-bottom: 20px;
+    }
+    .user-info {
+        font-size: 0.9rem;
+    }
+    .logout-btn {
+        font-size: 0.9rem;
+        margin-left: 10px;
+    }
+    .main-content-header h1 {
+        font-size: 2rem;
+    }
+    .carousel-slide img {
+        height: 300px; /* ปรับความสูงรูปภาพสำหรับมือถือ */
+    }
+}

@@ -1,0 +1,126 @@
+/*
+ * การตั้งค่าพื้นฐานของหน้าเว็บ
+ */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Kanit', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #a4e5c8 0%, #7ec2b0 100%);
+    color: #333;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/*
+ * การตกแต่ง Container ของ Register Form
+ */
+.register-container {
+    background-color: #ffffff;
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 380px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.register-container:hover {
+    transform: translateY(-5px);
+}
+
+/*
+ * การตกแต่งส่วนหัว
+ */
+.register-form h2 {
+    font-size: 2.2rem;
+    margin-bottom: 24px;
+    color: #333;
+}
+
+/*
+ * การตกแต่งช่องกรอกข้อมูล (Input)
+ */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #7ec2b0;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(126, 194, 176, 0.3);
+}
+
+/*
+ * การตกแต่งปุ่มสมัครสมาชิก
+ */
+.register-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(to right, #7ec2b0, #40a08e);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(64, 160, 142, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.register-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(64, 160, 142, 0.5);
+}
+
+/*
+ * การตกแต่ง Links
+ */
+.links-group {
+    margin-top: 25px;
+    font-size: 0.9rem;
+}
+
+.links-group p {
+    margin: 0;
+    color: #666;
+}
+
+.links-group a {
+    color: #40a08e;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.links-group a:hover {
+    color: #7ec2b0;
+    text-decoration: underline;
+}
